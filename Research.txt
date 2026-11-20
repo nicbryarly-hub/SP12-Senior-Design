@@ -1,0 +1,27 @@
+Displaying Hello on screen of led matrices
+A. Yedilkhan, S. Rassim, B. Andrey and N. Ari, "Design of an information display based on several LED matrices and a single microcontroller," 2013 7th International Conference on Application of Information and Communication Technologies, Baku, Azerbaijan, 2013, pp. 1-4, doi: 10.1109/ICAICT.2013.6722728. keywords: {Light emitting diodes;Microcontrollers;Registers;Educational institutions;Computers;Pins;Hardware},
+
+Displaying and Programming a dot led display with a micro controller
+1] M. Stabile, “Controlling a dot matrix LED display with a microcontroller,” Media Arts and Technology, University of California, Santa Barbara, CA, USA, course paper, MAT 200C, Winter 2008. Accessed: Nov. 6, 2026. [Online]. Available: https://w2.mat.ucsb.edu/200C/2008_Students/MAT-200C_2008_Files/matt_stabile/MAT200CStabile.pdf 
+
+
+Sending images from iphone to microcontroller to randomly placed led
+T. Facchinetti, A. Bonandin, G. Benetti and D. D. Martini, "Distributed architecture for a smart LEDs display system based on MQTT," 2020 25th IEEE International Conference on Emerging Technologies and Factory Automation (ETFA), Vienna, Austria, 2020, pp. 1243-1246, doi: 10.1109/ETFA46521.2020.9212084. keywords: {Strips;Protocols;Image color analysis;Conferences;Display systems;Lighting;Light emitting diodes;Display system;distributed system;LED;MQTT;image processing},
+
+	
+Research Related to the Web Application\
+
+Using Canvas API to split up Images and Extract Data
+
+Goes over how drawImage() function can break up a whole image with a specified height and width of pixels
+-https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/drawImage?utm_source=chatgpt.com
+
+This one goes over how the information is actually extracted. And what is extracted like rgb data. Will be usefull to know to figure out how to tell the leds what to display
+-https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/getImageData?utm_source=chatgpt.com
+
+A big part of the project is about not needing to be connected to the internet so all the things mentioned in this article is important to continue researching. This particular article is about indexedDB which is a popular client service that works well for offline applications like ours
+“Rich Internet Applications (RIAs) are of a great demand to users due to the diversity of functionality they provide [1]. Along with cloud computing and mobile applications, it became ubiquitous to Internet users [2]. The term Rich Internet Applications was first introduced by Macromedia [3]. An RIA transfers processing from being full-dependent on the server and specifies some parts of the web application to run on the client machine by means of the browser [4]. Offline web client (application) is a type of RIA, it supports users' operations without the need for the user to be connected to the Internet [5]. Offline web client (applications) leads us to the term Intermittently-Connected Web Applications (ICWA). An ICWA is a web application that reads and modifies data and keeps on functioning even though there is no connection to the Internet [6]. “
+“IndexedDB is the database equipped with HTML5 and supported by some browsers. It is a low-level API that allows client-side storage of data. IndexedDB is a W3C recommendation, it performs data storage based on the key-value model. At the lowest level of detail, IndexedDB uses B Trees as a means of storing the data in the file system [13]. “
+A. Al-Shaikh and A. Sleit, "Evaluating IndexedDB performance on web browsers," 2017 8th International Conference on Information Technology (ICIT), Amman, Jordan, 2017, pp. 488-494, doi: 10.1109/ICITECH.2017.8080047. keywords: {Browsers;Databases;HTML;Internet;XML;Information technology;Testing;IndexedDB;HTML5;Webpage Local Storage;Database Performance Analysis;Browser Databases;Client-Side Database},
+4.
+

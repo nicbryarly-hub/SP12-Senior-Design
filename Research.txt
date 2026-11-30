@@ -25,3 +25,96 @@ A big part of the project is about not needing to be connected to the internet s
 A. Al-Shaikh and A. Sleit, "Evaluating IndexedDB performance on web browsers," 2017 8th International Conference on Information Technology (ICIT), Amman, Jordan, 2017, pp. 488-494, doi: 10.1109/ICITECH.2017.8080047. keywords: {Browsers;Databases;HTML;Internet;XML;Information technology;Testing;IndexedDB;HTML5;Webpage Local Storage;Database Performance Analysis;Browser Databases;Client-Side Database},
 4.
 
+Source # 2
+https://www.youtube.com/watch?v=-AzFQN9Vp7k
+Video suggests that if you don’t need IndexDb dont use it, use local storage instead
+What is IndexDb
+Web app api, works for offline stuff but is for mostly browser based applications
+Benefits:
+Works really well for offline applications
+You can store almost any kind of value vs a local storage where it would be just strings
+Can store a lot more data than local DB (2GB)
+Is pretty Fast
+Asynchronous API, this works well or the project I think because you have to upload large files and wait for them to compile and upload to a bund of different things
+Full Browser Support
+
+Limitations
+Uses Structured Cloning Algortithm
+Could block the UI
+Might have to use web workers or convert data to binary as workarounds for large data
+
+
+Source #3
+https://learn.microsoft.com/en-us/windows/apps/develop/data-access/sqlite-data-access?utm_source=chatgpt.com
+Talks about what SQLlite is
+Paired with WinUI
+Recommends an Abstraction Layer called entity layer core
+
+Source #4
+https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API?utm_source=chatgpt.com
+Talks about IndexDB
+IndexedDB is a low-level API for client-side storage of significant amounts of structured data, including files/blobs.  
+Goes over general overview, also mentions the Structured Clone Algortithm and Weebworkers
+Source #5
+https://www.youtube.com/watch?v=hDXpizYrszI
+Features of SQLlite,
+Self contained, no configurations
+Can store up to 288 TB
+Serverless
+A bajillion people use it
+
+Source #6
+https://www.youtube.com/watch?v=zsjvFFKOm3c
+Overview of SQL
+Covers  abit of syntax
+Says sql is a c based language that is used for a lot of data bases
+
+
+Source #7
+https://www.youtube.com/watch?v=8Xyn8R9eKB8
+Gives a thorough in depth introduction to SQLite
+SQLite is free to use both commercially and production
+Describes as basically every instance of the database is embedded in the application you download. Every instance is independent and are not connected to each other
+In a web application normally you would have 1 database for anyone who access that website, this is not the case for SQLlite
+Goes over syntax and how to download it and how to retrieve, delete, and update data
+
+Source #8
+https://www.youtube.com/watch?v=m3OjWNFREJo
+Goes over Electron JS
+Basically a framework that helps connect a front end like our current proof of concept web app to a backend like node.js and to our data base of choice
+
+Source #9
+https://www.youtube.com/watch?v=3yqDxhR2XxE
+Electron bundles chromium and node.js on download
+Goes over en example on how to make a screen recording app using just Javascript, Css, and html
+Doesn’t show how to connect a database or a backend
+Benefit:
+Easily creates a great user interface
+I can pretty easily transfer my current files for my proof of concept over to this
+Applications can pretty easily run offline and can store directly to the computer
+Limitations:
+Large app size
+And uses a lot of ram
+Higher Resource Usage
+
+Source #10
+https://www.youtube.com/watch?v=nMvjcBTFlPA
+Electron has a small database thing but can only work for json files and not great for anything larger like even a search command
+Electron can connect to a database thing like SQLite
+SQLite is written in C for easy compatibility
+Goes over how to make a small application that includes an Electron App that uses SQL lite
+
+
+Notes:
+Why SQLite and not IndexDb
+SQLite is highly tested for a wide range of  desktop applications while IndexDB is a highly specialised api that while researching brought me to web apps, though it can be used for desktop applications. SQL is just better built for them
+SQLite is a contained and stored on the device through the application, much more seamless for a packaged app.
+Fewer handoffs, SQL saves stuff in the backend while indexdb keeps passing things from the react side of things to index db and back when info is needed
+App structure
+React - Front End
+SQLite - database
+Python Flask - Backend
+
+
+ 
+
